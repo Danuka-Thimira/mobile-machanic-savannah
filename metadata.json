@@ -1,0 +1,6 @@
+{
+  "name": "ABC Mobile Mechanic — Savannah, GA",
+  "description": "Mobile mechanic service in Savannah, Georgia and surrounding areas. Diagnostics, brakes, batteries, oil changes, and pre-purchase inspections at your location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

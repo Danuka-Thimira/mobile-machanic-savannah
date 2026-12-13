@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export output
+.next/
+out/
+next-env.d.ts
+
+# Build & coverage artifacts
+build/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment files (keep .env.example)
+.env*
+!.env.example
+
+# OS & logs
+.DS_Store
+*.log
+
+# Tooling / local scratch
+.aistudio/
+.playwright-cli/
+AGENTS.md
